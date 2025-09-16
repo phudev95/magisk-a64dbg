@@ -1,0 +1,6 @@
+id=magisk-a64dbg
+name=MagiskA64Dbg
+version=1.0.0
+versionCode=1000
+author=Phu Phan
+description=Automatically deploys and manages A64dbg server for remote debugging and reverse engineering on Android devices
